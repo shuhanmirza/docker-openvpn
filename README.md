@@ -26,7 +26,7 @@ a corresponding [Digital Ocean Community Tutorial](http://bit.ly/1AGUZkq).
 
 #### start container
 ```commandline
-/start_docker.sh ovpn-data-example
+./start_docker.sh ovpn-data-example
 ```
 
 #### onboard client
